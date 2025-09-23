@@ -1,4 +1,4 @@
-# Official Implementation of "Multi-source Multimodal Progressive Domain Adaption for Audio-Visual Deception Detection"
+# [MM 2025 SVC Workshop] Official Implementation of "Multi-source Multimodal Progressive Domain Adaption for Audio-Visual Deception Detection"
 
 [![arXiv](https://img.shields.io/badge/arXiv-2508.12842-red)](https://arxiv.org/abs/2508.12842)
 
